@@ -7,3 +7,4 @@ uripatterns = [
     path('', views.index, name="index"),
     path('categoria/', views.categoria, name="categoria"),
 ]
+]
