@@ -10,7 +10,7 @@
 <button onclick="location.href=''"  class="btn btn-primary">Nova Categoria </button>
 
 
-<button onclick="location.href=''"  class="btn btn-primary">Recarregar </button>
+<button class="btn btn-primary" onclick="location='{% url 'categoria' %}'">Recarregar</button>
 
 
 <table style="margin-top:15px" class="table table-bordered table-hover">
@@ -36,6 +36,9 @@
                 <button onclick="location='#'"  class="btn btn-warning">Alterar </button>
                 <a href="#" class="btn btn-danger" 
                 onclick="return confirm('Tem certeza que deseja remover este registro?');">Excluir</a>
+                <button class="btn btn-info" onclick="location='{% url 'detalhes_categoria' item.id %}'">Detalhes</button>
+                <button class="btn btn-warning" onclick="location='{% url 'editar_categoria' item.id %}'">Alterar</button>
+                <button class="btn btn-danger" onclick="if(confirm('Deseja realmente excluir esta categoria?')) location='{% url 'remover_categoria' item.id %}'">Excluir</button>
             </td> 
         </tr>
         {% endfor %}

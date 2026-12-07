@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="card">
+    <div class="card-header bg-primary text-white">
+        <h4>Detalhes da Categoria</h4>
+    </div>
+    <div class="card-body">
+        <div class="mb-3">
+            <label class="form-label">ID:</label>
+            <input type="text" class="form-control" value="{{ categoria.id }}" readonly>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Nome:</label>
+            <input type="text" class="form-control" value="{{ categoria.nome }}" readonly>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Ordem:</label>
+            <input type="text" class="form-control" value="{{ categoria.ordem }}" readonly>
+        </div>
+        <button class="btn btn-secondary" onclick="location='{% url 'categoria' %}'">Voltar</button>
+    </div>
+</div>
+{% endblock %}
