@@ -36,7 +36,8 @@
                 <button onclick="location='#'"  class="btn btn-warning">Alterar </button>
                 <a href="#" class="btn btn-danger" 
                 onclick="return confirm('Tem certeza que deseja remover este registro?');">Excluir</a>
-                <button class="btn btn-info" onclick="location='{% url 'detalhes_categoria' item.id %}'">Detalhes</button>    
+                <button class="btn btn-info" onclick="location='{% url 'detalhes_categoria' item.id %}'">Detalhes</button> 
+                <button class="btn btn-primary" onclick="location='{% url 'form_categoria' %}'">Nova Categoria</button>   
             </td> 
         </tr>
         {% endfor %}
